@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model and data artifacts
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Docling conversion outputs
+docling_chapter/
+docling_questions/
+
+# Model caches
+.cache/
+.cache_huggingface/
+huggingface/
+sentence_transformers/
+
+# Logs
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+# Core document conversion and processing
+docling>=2.0
+
+# Embeddings and reranking
+sentence-transformers>=3.0
+rank-bm25>=0.2.2
+faiss-cpu>=1.8.0
+
+# Generator model and inference
+transformers>=4.45
+accelerate>=0.34
+torch>=2.4
+
+# General utilities
+numpy>=1.26
+tqdm>=4.66
