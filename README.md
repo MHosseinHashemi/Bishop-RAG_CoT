@@ -128,8 +128,7 @@ The default number of questions is controlled by `RUN_LIMIT` in `config.py`.
 
 <img width="1597" height="256" alt="image" src="https://github.com/user-attachments/assets/618c0ad5-36ba-40b2-87e5-bcbbb8996afc" />
 
-<details>
-<summary><strong>View generated answer for Exercise 3.2</strong></summary>
+### Generated answer for Exercise 3.2
 
 To solve Exercise 3.2, we need to show that the matrix
 
@@ -139,7 +138,7 @@ $$
 
 projects any vector $v$ onto the space spanned by the columns of $\Phi$. Additionally, we need to show that the least-squares solution (3.15) corresponds to an orthogonal projection of the vector $t$ onto the manifold $S$.
 
-### Step 1: Prove that $\Phi(\Phi^T\Phi)^{-1}\Phi^T$ projects any vector $v$ onto the space spanned by the columns of $\Phi$
+#### Step 1: Prove that $\Phi(\Phi^T\Phi)^{-1}\Phi^T$ projects any vector $v$ onto the space spanned by the columns of $\Phi$
 
 Let $v$ be any vector in $\mathbb{R}^N$. We want to show that
 
@@ -149,7 +148,7 @@ $$
 
 is the projection of $v$ onto the space spanned by the columns of $\Phi$.
 
-#### Step 1.1: Express the projection of $v$ onto the columns of $\Phi$
+##### Step 1.1: Express the projection of $v$ onto the columns of $\Phi$
 
 The projection of $v$ onto the space spanned by the columns of $\Phi$ is given by:
 
@@ -157,13 +156,13 @@ $$
 P_v = \Phi(\Phi^T\Phi)^{-1}\Phi^T v
 $$
 
-#### Step 1.2: Verify that $P_v$ is in the column space of $\Phi$
+##### Step 1.2: Verify that $P_v$ is in the column space of $\Phi$
 
 Since $\Phi$ is an $N \times M$ matrix, $(\Phi^T\Phi)^{-1}$ exists because $\Phi^T\Phi$ is an $M \times M$ matrix and is assumed to be invertible. Therefore, $\Phi(\Phi^T\Phi)^{-1}\Phi^T$ is an $N \times N$ matrix.
 
 By construction, $\Phi(\Phi^T\Phi)^{-1}\Phi^T$ maps any vector $v$ in $\mathbb{R}^N$ to a vector in the column space of $\Phi$.
 
-#### Step 1.3: Verify that $P_v$ is the best approximation of $v$ in the column space of $\Phi$
+##### Step 1.3: Verify that $P_v$ is the best approximation of $v$ in the column space of $\Phi$
 
 To show that $P_v$ is the best approximation of $v$ in the column space of $\Phi$, we need to show that $P_v$ minimizes the Euclidean distance between $v$ and any vector in the column space of $\Phi$.
 
@@ -202,7 +201,7 @@ $$
 
 Therefore, $\Phi(\Phi^T\Phi)^{-1}\Phi^T v$ is indeed the projection of $v$ onto the space spanned by the columns of $\Phi$.
 
-### Step 2: Show that the least-squares solution corresponds to an orthogonal projection of the vector $t$ onto the manifold $S$
+#### Step 2: Show that the least-squares solution corresponds to an orthogonal projection of the vector $t$ onto the manifold $S$
 
 From the provided evidence, we know that the least-squares solution $w_{ML}$ is given by:
 
@@ -210,7 +209,7 @@ $$
 w_{ML} = (\Phi^T\Phi)^{-1}\Phi^T t
 $$
 
-#### Step 2.1: Interpret $w_{ML}$ geometrically
+##### Step 2.1: Interpret $w_{ML}$ geometrically
 
 The expression
 
@@ -220,7 +219,7 @@ $$
 
 represents the orthogonal projection of the vector $t$ onto the subspace spanned by the columns of $\Phi$. This is because $(\Phi^T\Phi)^{-1}\Phi^T$ is the Moore-Penrose pseudo-inverse of $\Phi$, which performs an orthogonal projection.
 
-#### Step 2.2: Confirm the orthogonality
+##### Step 2.2: Confirm the orthogonality
 
 To confirm that this projection is orthogonal, we note that the Moore-Penrose pseudo-inverse $\Phi^\dagger$ satisfies the following properties:
 
@@ -230,7 +229,7 @@ To confirm that this projection is orthogonal, we note that the Moore-Penrose ps
 
 Thus, $\Phi^\dagger\Phi$ projects any vector onto the subspace spanned by the columns of $\Phi$, and since $\Phi^\dagger$ is the Moore-Penrose pseudo-inverse, this projection is orthogonal.
 
-### Conclusion
+#### Conclusion
 
 The matrix
 
@@ -245,8 +244,6 @@ w_{ML} = (\Phi^T\Phi)^{-1}\Phi^T t
 $$
 
 corresponds to an orthogonal projection of the vector $t$ onto the manifold $S$.
-
-</details>
 
 ## Disclaimers
 
