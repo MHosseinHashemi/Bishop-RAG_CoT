@@ -124,11 +124,12 @@ python main.py --limit 5 --output outputs/sample_results.json
 
 The default number of questions is controlled by `RUN_LIMIT` in `config.py`.
 
-## Example Results
+## Example Run
 
 <img width="1597" height="256" alt="image" src="https://github.com/user-attachments/assets/618c0ad5-36ba-40b2-87e5-bcbbb8996afc" />
 
-### Generated answer for Exercise 3.2
+---
+### Generated answer
 
 To solve Exercise 3.2, we need to show that the matrix
 
